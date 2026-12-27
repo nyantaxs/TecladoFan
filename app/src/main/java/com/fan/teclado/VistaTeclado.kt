@@ -41,7 +41,7 @@ class VistaTeclado(c: Context, private val tecla: (String) -> Unit) : LinearLayo
     private fun v(k: String) = valores[k]!!
 
     override fun onDraw(c: Canvas) {
-        c.drawColor(Color.rgb(150, 101, 115))
+        c.drawColor(Color.rgb(32, 33, 36))
         val b = foto ?: return
         val escala = maxOf(width / b.width.toFloat(), height / b.height.toFloat()) * (1 + v("zoom") / 50f)
         val m = Matrix()
